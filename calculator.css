@@ -1,0 +1,62 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: skyblue;
+}
+
+.container {
+    background-color: rgb(17, 17, 17);
+    /* height: 300px; */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#input {
+    padding: 10px;
+    text-align: right;
+    margin-bottom: 15px;
+    font-size: large;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+}
+
+
+.button_group{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.button_group button{
+    height: 50px;
+    width: 50px;
+    font-size: large;
+    margin-bottom: 10px;
+    border-radius: 50%;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+.operators{
+    background-color: orange;
+    color: white;
+}
+
+.func{
+    background-color: rgb(175, 175, 175);
+}
+
+.numbers{
+    background-color: rgb(94, 93, 93);
+}

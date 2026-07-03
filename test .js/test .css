@@ -1,0 +1,205 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #050508;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Background Glow Effects */
+body::before {
+    content: '';
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(111, 66, 193, 0.25) 0%, rgba(0,0,0,0) 70%);
+    top: 20%;
+    left: 20%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.container {
+    display: flex;
+    width: 100%;
+    max-width: 1000px;
+    padding: 20px;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 1;
+    gap: 50px;
+}
+
+/* Brand Section Styling */
+.brand-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.logo-icon {
+    background-color: #9d5cff;
+    width: 100px;
+    height: 100px;
+    border-radius: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 8px 24px rgba(157, 92, 255, 0.3);
+    margin-bottom: 20px;
+}
+
+.logo-icon svg {
+    width: 55px;
+    height: 55px;
+    color: #ffffff;
+}
+
+.brand-name {
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+/* Form Card Styling */
+.form-container {
+    background: rgba(25, 25, 35, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    padding: 40px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 420px;
+}
+
+.form-container h2 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+/* Floating Label Input Fields */
+.input-group {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 6px;
+    outline: none;
+    color: #fff;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus,
+.input-group input:not(:placeholder-shown) {
+    border-color: #9d5cff;
+    background: rgba(157, 92, 255, 0.05);
+}
+
+.input-group label {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(255, 255, 255, 0.4);
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+
+/* Floating label effect on focus */
+.input-group input:focus ~ label,
+.input-group input:not(:placeholder-shown) ~ label {
+    top: -10px;
+    left: 10px;
+    font-size: 0.8rem;
+    padding: 0 6px;
+    background: #14141e; /* matches container backdrop background color visual blur */
+    color: #9d5cff;
+    border-radius: 4px;
+}
+
+/* Button Design */
+.btn-submit {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #a770ff, #8236ff);
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+    margin-top: 10px;
+}
+
+.btn-submit:hover {
+    opacity: 0.9;
+}
+
+/* Checkbox Section */
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    margin-top: 4px;
+    accent-color: #9d5cff;
+    cursor: pointer;
+}
+
+.checkbox-group label {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.5);
+    line-height: 1.4;
+}
+
+.checkbox-group a, .login-link {
+    color: #9d5cff;
+    text-decoration: none;
+}
+
+.checkbox-group a:hover, .login-link:hover {
+    text-decoration: underline;
+}
+
+/* Footer Section */
+.footer-text {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.4);
+}
+
+/* Responsive Design for Mobile Devices */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        gap: 40px;
+    }
+    
+    .brand-name {
+        font-size: 2.2rem;
+    }
+}

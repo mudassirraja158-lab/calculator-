@@ -1,0 +1,170 @@
+/* body{
+background-color: black;
+margin-top: 200px;
+}
+
+
+.container{
+box-sizing: border-box;
+border: 1px solid rgb(12, 12, 147);
+border-radius: 10px;
+width: 250px;
+margin: auto;
+margin-top: 200px;
+background-color: pink;
+
+
+
+}
+ul {
+list-style-type: none;
+
+
+
+}
+h2{
+
+    color: red;
+    margin-left: 30px;
+    margin-bottom: 15px;
+}
+input{
+text-align: center;
+background-color:pink;
+color:white;
+width: 80%;
+}
+button{
+    margin-left: 45px;
+  margin-top: 5px;
+  background-color:blue;
+width: 70px;
+border-radius: 5px;
+color: white;
+border: 1px solid white;
+    
+} */
+/* body {
+  background-color: blueviolet;
+  margin-top: 200px;
+}
+
+.container {
+  box-sizing: border-box;
+  border: 1px solid rgb(12, 12, 147);
+  border-radius: 10px;
+  width: 400px;
+  height: 400px;
+
+  margin: auto;
+  margin-top: 200px;
+  background-color: white;
+
+
+
+}
+
+
+
+h2 {
+
+  color: red;
+  margin-left: 30px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+input {
+  text-align: center;
+  background-color: pink;
+  color: white;
+  width: 80%;
+  gap: 50px;
+  margin-left: 20px;
+  margin-right: 10px;
+  margin-top: 20px;
+  padding: 5px;
+ text-align: center;
+ justify-content: center;
+  
+}
+
+button {
+ 
+  margin-top: 5px;
+  background-color: palevioletred;
+  width: 220px;
+  border-radius: 5px;
+  color: white;
+  border: 1px solid white;
+  margin: auto;
+  margin-top: 20px;
+  justify-content: center;
+  border: 1px solid thistle;
+  padding: 10px;
+  margin-left: 20px;
+  margin-right: 10px;
+} */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color:lightgreen;
+}
+
+.container {
+    background-color:black;
+    
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#input {
+    padding: 10px;
+    text-align: right;
+    margin-bottom: 15px;
+    font-size: large;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+}
+
+
+.button_group{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.button_group button{
+    height: 50px;
+    width: 50px;
+    font-size: large;
+    margin-bottom: 10px;
+    border-radius: 50%;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+.operators{
+    background-color:rgb(238, 156, 5);
+  color:white;
+}
+
+.func{
+    background-color:navajowhite;
+    
+}
+
+.numbers{
+    background-color:bisque;
+}
